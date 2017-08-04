@@ -15,6 +15,7 @@ PostgreSQL can be downloaded through most package managers on mainstream linux d
 $ sudo apt install postgresql postgresql-client
 ```
 [Wiki Page](http://wiki.debian.org/PostgreSql)
+
 **Fedora:**
 ```bash
 $ sudo yum install postgresql-server postgresql-contrib
@@ -25,4 +26,8 @@ $ sudo yum install postgresql-server postgresql-contrib
 ```bash
 $ sudo pacman -S postgresql postgresql-libs
 ```
+[Wiki Page](http://wiki.archlinux.org/index.php/PostgreSQL)
 
+### Mac OS X Install
+
+### Windows Install
