@@ -11,7 +11,7 @@ where ![f2] is the data point to be averaged and ![f3] is the match number in wh
 ```java
 public float calcRecencyBias(int[] inData){ //input an array of data
   float outData = 0.0; //define an output variable
-  /*iterate over each item in the list. This is done instead of iterating by 10 
+  /*Iterate over each item in the list. This is done instead of iterating by 10 
   because often there are holes in the data.*/
   for(int i = 1; i <= inData.length(); i++){ 
     //Add newly calculated data to the output variable the algorithm.
