@@ -4,10 +4,8 @@ One of the more unique aspects of the scouting system, recency bias provides a m
 
 # The Algorithm Itself
 Way the average is calculated can be represented by the following equation;
-```math
-\frac{\sum_{i=1}^{10}((1 + \frac{i}{10}) \times a_1)}{10} \times \frac{1}{2}
-```
- where $`a_1`$ is the data point to be averaged and $`i`$ is the match number in which the data point was collected. The data is multiplied by $`\frac{1}{2}`$ after the average is taken to bring the data back down to a normal range for match predictions. Programatically the function in the java code that handles the averaging looks more like this;
+![f1]
+ where ![f2] is the data point to be averaged and ![f3] is the match number in which the data point was collected. The data is multiplied by ![f4] after the average is taken to bring the data back down to a normal range for match predictions. Programatically the function in the java code that handles the averaging looks more like this;
 ```java
 public float calcRecencyBias(int[] inData){ //input an array of data
   float outData = 0.0; //define an output variable
@@ -17,4 +15,9 @@ public float calcRecencyBias(int[] inData){ //input an array of data
   return outData/20; //Return the outdata * 1/10 * 1/2, AKA divide the outdata by 20
 }
 ```
+[f1]: http://chart.apis.google.com/chart?cht=tx&chl=\frac{\sum_{i=1}^{10}((1 + \frac{i}{10}) \times a_1)}{10} \times \frac{1}{2}
+[f2]: http://chart.apis.google.com/chart?cht=tx&chl=a_1
+[f3]: http://chart.apis.google.com/chart?cht=tx&chl=i
+[f4]: http://chart.apis.google.com/chart?cht=tx&chl=\frac{1}{2}
+
 
