@@ -15,9 +15,9 @@ public float calcRecencyBias(int[] inData){ //input an array of data
   return outData/20; //Return the outdata * 1/10 * 1/2, AKA divide the outdata by 20
 }
 ```
-[f1]: http://chart.apis.google.com/chart?cht=tx&chl=\frac{\sum_{i=1}^{10}((1 + \frac{i}{10}) \times a_1)}{10} \times \frac{1}{2}
+[f1]: http://chart.apis.google.com/chart?cht=tx&chl=\\frac{\\sum_{i=1}^{10}((1 + \\frac{i}{10}) \\times a_1)}{10} \\times \\frac{1}{2}
 [f2]: http://chart.apis.google.com/chart?cht=tx&chl=a_1
 [f3]: http://chart.apis.google.com/chart?cht=tx&chl=i
-[f4]: http://chart.apis.google.com/chart?cht=tx&chl=\frac{1}{2}
+[f4]: http://chart.apis.google.com/chart?cht=tx&chl=\\frac{1}{2}
 
 
